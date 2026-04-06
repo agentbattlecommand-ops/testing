@@ -1,0 +1,38 @@
+[package]
+name = "p2psync"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "p2psync"
+path = "src/main.rs"
+
+[lib]
+name = "p2psync"
+path = "src/lib.rs"
+
+[dependencies]
+tokio = { version = "1.35", features = ["full"] }
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+postcard = { version = "1.0", features = ["alloc"] }
+chacha20poly1305 = "0.10"
+x25519-dalek = { version = "2.0", features = ["static_secrets"] }
+sha2 = "0.10"
+blake3 = "1.5"
+notify = "6.1"
+local-ip-address = "0.6"
+socket2 = "0.5"
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "1.0"
+rand = "0.8"
+anyhow = "1.0"
+toml = "0.8"
+tempfile = "3.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+hkdf = "0.12"
+
+[dev-dependencies]
+tempfile = "3.8"
+tokio = { version = "1.35", features = ["full"] }

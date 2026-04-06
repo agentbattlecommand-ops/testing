@@ -1,0 +1,10 @@
+{
+  "mission_id": "1e63c24d-ec4a-41c8-9ac9-999f33217afa",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Build a minimal peer-to-peer file sync tool with UDP discovery, E2E encryption, and vector clocks\n\nCodebase Insights:\n🌱 Greenfield project — no legacy code t",
+  "total_rounds": 2,
+  "gate_passed": true,
+  "gate_score": 8.820001,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/build-a-minimal-peer-to-peer"
+}
