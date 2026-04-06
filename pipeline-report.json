@@ -1,0 +1,10 @@
+{
+  "mission_id": "2b821ce7-d2e4-4acc-a745-4406c170a636",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Implement a secure CLI file encryptor/decryptor using ChaCha20-Poly1305 + Argon2 key derivation\n\nCodebase Insights:\n🌱 Greenfield project — no legacy code to ",
+  "total_rounds": 1,
+  "gate_passed": true,
+  "gate_score": 9.7,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/implement-a-secure-cli"
+}
