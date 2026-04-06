@@ -1,0 +1,10 @@
+{
+  "mission_id": "088e1327-6ad2-4301-967a-46bcd89b4d08",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Build a simple Rust CLI temperature converter between Celsius, Fahrenheit, and Kelvin with colored output and unit tests\n\nCodebase Insights:\n🌱 Greenfield pro",
+  "total_rounds": 1,
+  "gate_passed": true,
+  "gate_score": 9.78,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/build-a-simple-rust"
+}
