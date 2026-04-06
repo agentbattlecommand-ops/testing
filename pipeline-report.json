@@ -1,0 +1,10 @@
+{
+  "mission_id": "d23e3ab2-229a-47c8-b386-aca0f0cc436b",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Create a high-performance Rust CLI that processes images in parallel (resize, compress, thumbnail) using rayon\n\nCodebase Insights:\n🌱 Greenfield project — no ",
+  "total_rounds": 1,
+  "gate_passed": true,
+  "gate_score": 9.059999,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/create-a-high-performance-rust"
+}
