@@ -1,0 +1,10 @@
+{
+  "mission_id": "e017e014-1e89-4d5a-8f55-8401a750650c",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Build a mini autonomous coding agent framework in Rust called mini-claw with plan, generate, verify loop\n\nCodebase Insights:\n🌱 Greenfield project — no legacy",
+  "total_rounds": 1,
+  "gate_passed": true,
+  "gate_score": 9.42,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/build-a-mini-autonomous"
+}
