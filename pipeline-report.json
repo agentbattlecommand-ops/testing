@@ -1,0 +1,10 @@
+{
+  "mission_id": "49e27e6f-dd63-48c3-832a-4107727886c5",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Build a terminal UI task manager using ratatui with add, list, complete, delete, and JSON storage\n\nCodebase Insights:\n🌱 Greenfield project — no legacy code t",
+  "total_rounds": 1,
+  "gate_passed": true,
+  "gate_score": 9.64,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/build-a-terminal-ui"
+}
