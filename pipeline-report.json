@@ -1,0 +1,10 @@
+{
+  "mission_id": "290cee4d-107a-4f21-8c34-135f39844dc8",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Create a reusable Rust library with date/time utilities: parsing, formatting, relative times, business days\n\nCodebase Insights:\n🌱 Greenfield project — no leg",
+  "total_rounds": 1,
+  "gate_passed": true,
+  "gate_score": 9.4,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/create-a-reusable-rust"
+}
