@@ -1,0 +1,36 @@
+[package]
+name = "saasforge"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "saasforge"
+path = "src/main.rs"
+
+[lib]
+name = "saasforge"
+path = "src/lib.rs"
+
+[dependencies]
+axum = { version = "0.7", features = ["macros"] }
+tokio = { version = "1.38", features = ["full"] }
+tower = "0.4"
+tower-http = { version = "0.5", features = ["cors", "trace"] }
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "chrono", "uuid", "migrate", "macros"] }
+jsonwebtoken = "9.3"
+argon2 = "0.5"
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.8", features = ["v4", "serde"] }
+dotenvy = "0.15"
+thiserror = "1.0"
+axum-extra = { version = "0.9", features = ["cookie"] }
+cookie = { version = "0.18", features = ["secure"] }
+http = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+reqwest = { version = "0.12", features = ["json", "cookies"] }
+tokio = { version = "1.38", features = ["full"] }
