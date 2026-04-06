@@ -1,0 +1,10 @@
+{
+  "mission_id": "0c85bf17-383b-476d-b006-e1124cc3a3b3",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Implement a lightweight distributed message queue in Rust with persistent storage and exactly-once delivery\n\nCodebase Insights:\n🌱 Greenfield project — no leg",
+  "total_rounds": 5,
+  "gate_passed": true,
+  "gate_score": 9.52,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/implement-a-lightweight-distri"
+}
