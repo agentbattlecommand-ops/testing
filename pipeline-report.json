@@ -1,0 +1,10 @@
+{
+  "mission_id": "cda78d60-595e-420f-af95-0d81243bf111",
+  "refined_mission_preview": "REFINED MISSION (auto-analyzed)\n\nOriginal: Add real-time WebSocket task updates with broadcast to connected clients\n\nCodebase Insights:\n🌱 Greenfield project — no legacy code to analyze.\n\nRefined Scope",
+  "total_rounds": 1,
+  "gate_passed": true,
+  "gate_score": 9.78,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthforgeV1/generated/add-real-time-websocket-task"
+}
