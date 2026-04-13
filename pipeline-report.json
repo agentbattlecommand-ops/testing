@@ -1,0 +1,10 @@
+{
+  "mission_id": "98b32e0a-4c45-4c16-b21a-689f03e13fb3",
+  "refined_mission_preview": "FINAL REFINED MISSION\n\nOriginal: hi there! I am David and i have a dream! Help me build the perfect persoanl secretery - she will be powered by qwen 3 8b - she should be able to give the current time.",
+  "total_rounds": 1,
+  "gate_passed": true,
+  "gate_score": 9.78,
+  "compile_passed": true,
+  "autofix_count": 0,
+  "output_dir": "/Users/abcc/Desktop/abcc_projects/stealthsambaV2/generated/hi-there-i-am"
+}

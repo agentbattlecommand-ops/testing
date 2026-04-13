@@ -1,0 +1,5 @@
+=== dedup pass @ epoch 1775936878 ===
+  ⚠️  test-bypass-warn: 1/1 test file(s) never invoke the binary: integration_test.rs
+     (CLI arg parsing, stdin, exit codes untested — consider assert_cmd or std::process::Command)
+  (no actions taken — code is clean)
+=== done: 0 fix(es) ===
